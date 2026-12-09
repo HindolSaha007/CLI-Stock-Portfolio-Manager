@@ -1,6 +1,6 @@
 # CLI-Stock-Portfolio-Manager
 
-# #Features & Uses
+## Features & Uses
 
 • Add & Update Holdings: Log new stock purchases with name, share price, brokerage fee, sector/category, and quantity. If the stock already exists in your portfolio, the system automatically recalculates your weighted average price, sums up your total brokerage, and updates the total share count.
 • Persistent Binary Storage: Stores active holdings (Stocks list.bin), granular purchase logs (Stock_history.bin), and unique sector indexes (Sector.bin) locally on your machine so data persists between sessions.
