@@ -23,20 +23,17 @@ A lightweight, command-line **Stock Portfolio Manager** written in C++. It allow
 * A terminal that supports **ANSI escape codes** for colored output (Linux/macOS terminals, Windows Terminal, or VS Code integrated terminal).
 
 ### Compilation & Execution
-1. **Clone the repository** (or save the source code as `portfolio_manager.cpp`):
-   ```bash
-   git clone https://github.com
-   cd cli-portfolio-manager
-   ```
+1. **Download `main.cpp`** (or clone the repository) into a dedicated folder on your machine.
 
-2. **Compile the code:**
+2. **Open a terminal in that folder and compile the code:**
    ```bash
-   g++ -o portfolio_manager portfolio_manager.cpp
+   g++ -o portfolio_manager main.cpp
    ```
 
 3. **Run the application:**
    * **Linux/macOS:** `./portfolio_manager`
    * **Windows:** `portfolio_manager.exe`
+
 
 ---
 
